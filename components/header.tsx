@@ -36,6 +36,9 @@ export function Header() {
             <a href="#about" className="text-foreground hover:text-primary transition-colors">
               About
             </a>
+            <a href="#payment" className="text-foreground hover:text-primary transition-colors">
+              Payment
+            </a>
             <a href="#contact" className="text-foreground hover:text-primary transition-colors">
               Contact
             </a>
@@ -65,6 +68,9 @@ export function Header() {
               <a href="#about" className="text-foreground hover:text-primary transition-colors">
                 About
               </a>
+               <a href="#payment" className="text-foreground hover:text-primary transition-colors">
+              Payment
+            </a>
               <a href="#contact" className="text-foreground hover:text-primary transition-colors">
                 Contact
               </a>
